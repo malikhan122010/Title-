@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="108" fill="#10131B"/>
+  <rect x="64" y="64" width="384" height="384" rx="56" fill="#0B0E15"/>
+  <!-- Top-left tile (2) -->
+  <rect x="92" y="92" width="152" height="152" rx="30" fill="#262A32"/>
+  <text x="168" y="192" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="82" fill="#E0E2ED">2</text>
+  <!-- Top-right tile (4) -->
+  <rect x="268" y="92" width="152" height="152" rx="30" fill="#AAC7FF"/>
+  <text x="344" y="192" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="82" fill="#002F65">4</text>
+  <!-- Bottom-left tile (8) -->
+  <rect x="92" y="268" width="152" height="152" rx="30" fill="#59D8E5"/>
+  <text x="168" y="368" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="82" fill="#00363B">8</text>
+  <!-- Bottom-right tile (16) -->
+  <rect x="268" y="268" width="152" height="152" rx="30" fill="#4CDF9F"/>
+  <text x="344" y="368" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="72" fill="#003823">16</text>
+</svg>

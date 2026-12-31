@@ -1,0 +1,6 @@
+{
+  "name": "Private Space — Galaxy S21 Ultra 5G",
+  "description": "Encrypted One UI Private Space vault and Device Specifications companion for Galaxy S21 Ultra 5G (SM-G998B/DS).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
