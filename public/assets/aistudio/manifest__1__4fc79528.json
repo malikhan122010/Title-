@@ -1,0 +1,50 @@
+{
+  "background_color": "#ffffff",
+  "description": "Encrypted One UI Private Space vault and Device Specifications companion for Galaxy S21 Ultra 5G (SM-G998B/DS).",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Tile Shift",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Til",
+  "start_url": "/",
+  "theme_color": "#10131B",
+  "icons": [
+    {
+      "src": "https://scintillating-quokka-109ac1.netlify.app/icon.svg",
+      "type": "image/svg+xml",
+      "isSquare": false,
+      "isPng": false,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 0,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    },
+    {
+      "src": "https://scintillating-quokka-109ac1.netlify.app/apple-touch-icon.png",
+      "isSquare": false,
+      "isPng": true,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 0,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    },
+    {
+      "src": "https://scintillating-quokka-109ac1.netlify.app/favicon.ico",
+      "type": "image/x-icon",
+      "sizes": "512x512",
+      "isSquare": true,
+      "isPng": false,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 512,
+      "is512x512": true,
+      "is256x256": false,
+      "is192x192": false
+    }
+  ]
+}
